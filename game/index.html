@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>PLASMA BREAKOUT — Neon Arcade</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #05010f; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: radial-gradient(1200px 700px at 50% 30%, #1a0b3d 0%, #05010f 70%); }
+  #game { display: block; width: min(100vw, calc(100vh * 1.5)); height: min(100vh, calc(100vw / 1.5)); touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="960" height="640" aria-label="PLASMA BREAKOUT: move the paddle to bounce the plasma ball and smash the brick grid"></canvas></div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
